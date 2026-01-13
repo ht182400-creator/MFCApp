@@ -1,0 +1,10 @@
+//Microsoft Visual C++ 生成的资源脚本。
+//
+// 此文件包含不应直接编辑的资源。
+// 相反，应使用资源编辑器编辑关联的 .rc 文件。
+//
+
+#ifdef APSTUDIO_INVOKED
+    #error 此文件不可由资源编辑器编辑。
+#endif // APSTUDIO_INVOKED
+
